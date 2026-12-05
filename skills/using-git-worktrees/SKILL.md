@@ -1,6 +1,6 @@
 ---
 name: using-git-worktrees
-description: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
+description: "현재 작업 공간과 격리되어야 하는 기능 작업을 시작할 때, 또는 구현 계획을 실행하기 전에 사용하세요 — 네이티브 도구나 git worktree 대체 방식으로 격리된 작업 공간을 마련합니다."
 ---
 
 # Using Git Worktrees

@@ -1,6 +1,6 @@
 ---
 name: diagnosing-superpowers
-description: Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, "it took too long", "why is it so expensive", "what is it doing" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.
+description: "superpowers 세션이 잘못 돌아가서 그 이유를 알고 싶을 때 사용하세요 — 반복 작업, 무시된 계획, 자꾸 어긋나는 진행, 형편없는 결과, 발동하지 않은 스킬, '너무 오래 걸렸어', '왜 이렇게 비싸', '지금 뭐 하는 거야' 같은 상황 — 또는 현재 세션이나 id·경로로 지정한 과거 세션에 대해 superpowers 유지관리자에게 보낼 버그 리포트를 작성하려 할 때, 어떤 하네스에서든 사용합니다."
 ---
 
 # Diagnosing Superpowers

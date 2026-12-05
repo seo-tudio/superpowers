@@ -1,6 +1,6 @@
 ---
 name: requesting-code-review
-description: Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+description: "작업을 마쳤거나 큰 기능을 구현했을 때, 또는 머지 전에 결과물이 요구사항을 충족하는지 확인할 때 사용하세요."
 ---
 
 # Requesting Code Review

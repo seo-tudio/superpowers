@@ -1,6 +1,6 @@
 ---
 name: executing-plans
-description: Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available
+description: "구현 계획을 현재 세션에서 직접 구현자로서 실행할 때 사용하세요 — 사용자가 인라인 실행을 택했거나 서브에이전트 도구를 쓸 수 없을 때입니다."
 ---
 
 # Executing Plans

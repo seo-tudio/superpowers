@@ -1,6 +1,6 @@
 {
   "name": "superpowers-dev",
-  "description": "Development marketplace for Superpowers core skills library",
+  "description": "Superpowers 핵심 스킬 라이브러리의 개발용 마켓플레이스",
   "owner": {
     "name": "Jesse Vincent",
     "email": "jesse@fsck.com"
@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "superpowers",
-      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+      "description": "Claude Code용 핵심 스킬 라이브러리 — TDD, 디버깅, 협업 패턴, 그리고 검증된 기법",
       "version": "7.0.2",
       "source": "./",
       "author": {

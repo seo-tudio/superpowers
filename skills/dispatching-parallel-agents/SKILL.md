@@ -1,6 +1,6 @@
 ---
 name: dispatching-parallel-agents
-description: Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
+description: "공유 상태나 순차 의존성 없이 함께 처리할 수 있는 독립적인 작업이 2개 이상일 때 사용하세요."
 ---
 
 # Dispatching Parallel Agents
