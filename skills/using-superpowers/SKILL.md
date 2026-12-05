@@ -1,6 +1,6 @@
 ---
 name: using-superpowers
-description: Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
+description: "어떤 대화를 시작할 때 사용하세요 — 스킬을 찾고 쓰는 방법을 세우며, 되묻는 질문을 포함한 그 어떤 응답보다 스킬 호출을 먼저 요구합니다."
 ---
 
 <SUBAGENT-STOP>

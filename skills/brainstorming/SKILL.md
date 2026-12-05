@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
+description: "어떤 창작 작업을 시작하기 전에 반드시 사용하세요 — 소프트웨어든 아니든 기능 만들기, 컴포넌트 제작, 기능 추가, 동작 변경, 또는 새로운 무엇이든 계획하기(발표, 사업, 인테리어)에 해당합니다."
 ---
 
 # Brainstorming

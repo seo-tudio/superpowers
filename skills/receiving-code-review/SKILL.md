@@ -1,6 +1,6 @@
 ---
 name: receiving-code-review
-description: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation
+description: "코드 리뷰 피드백을 받았을 때, 제안을 반영하기 전에 사용하세요. 특히 피드백이 불명확하거나 기술적으로 의문스러울 때 필요합니다 — 겉치레 동의나 무비판적 구현이 아니라 기술적 엄밀함과 검증을 요구합니다."
 ---
 
 # Code Review Reception

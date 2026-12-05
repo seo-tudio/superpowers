@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always
+description: "작업이 완료됐다, 고쳐졌다, 통과한다고 말하려 할 때, 커밋이나 PR을 만들기 전에 사용하세요 — 성공을 주장하기 전에 검증 명령을 실행해 출력을 확인하도록 요구합니다. 단정보다 증거가 늘 먼저입니다."
 ---
 
 # Verification Before Completion

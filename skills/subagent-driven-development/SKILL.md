@@ -1,6 +1,6 @@
 ---
 name: subagent-driven-development
-description: Use when executing implementation plans with independent tasks in the current session
+description: "현재 세션에서 독립적인 작업들로 이루어진 구현 계획을 실행할 때 사용하세요."
 ---
 
 # Subagent-Driven Development

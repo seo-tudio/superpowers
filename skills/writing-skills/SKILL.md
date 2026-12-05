@@ -1,6 +1,6 @@
 ---
 name: writing-skills
-description: Use when creating new skills, editing existing skills, or verifying skills work before deployment
+description: "새 스킬을 만들거나 기존 스킬을 고칠 때, 또는 배포 전에 스킬이 제대로 동작하는지 검증할 때 사용하세요."
 ---
 
 # Writing Skills

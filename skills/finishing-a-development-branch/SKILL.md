@@ -1,6 +1,6 @@
 ---
 name: finishing-a-development-branch
-description: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
+description: "구현이 끝나고 모든 테스트가 통과해, 작업을 어떻게 통합할지 결정해야 할 때 사용하세요."
 ---
 
 # Finishing a Development Branch

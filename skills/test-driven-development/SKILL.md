@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: Use when implementing any feature or bugfix, before writing implementation code
+description: "어떤 기능이나 버그 수정을 구현할 때, 구현 코드를 작성하기 전에 사용하세요."
 ---
 
 # Test-Driven Development (TDD)
